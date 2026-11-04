@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "build:pages": "SITE_BASE=/AnimeVRM.Motions/ vite build --outDir docs --emptyOutDir && touch docs/.nojekyll",
+    "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "check:contacts": "node scripts/check_contacts.ts"
   },

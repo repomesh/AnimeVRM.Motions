@@ -3,6 +3,8 @@
 VRM 向けのポーズのモーション（Mixamo 形式の FBX）を配るサイトです。一覧から選ぶと、
 [AnimeVRM engine](https://github.com/uemegu/AnimeVRM.engine) で描いたアオイがそのポーズで動きます。
 
+公開先: [http://megyo.jp/motions/](http://megyo.jp/motions/)
+
 プレビューの場所はアオイの部屋（順光の簡易3D）です。上半身のポーズは正面のバストアップ、全身のポーズは体が収まる距離から撮ります（座り・寝そべりは少し上から）。
 座り・横座り・寝そべりのポーズは、幅 1.6 m × 長さ 2.6 m のベッドの上で見せます。寝そべりは頭を枕側へ向け、マットレスの高さに合わせて置きます。
 カメラはドラッグで回せます。回したあとは、ほかのポーズを選んでもその向きのままです。
@@ -32,12 +34,19 @@ http://localhost:5194 を開きます。
 
 ## 公開
 
-GitHub Pages（main ブランチの `docs/`）で https://uemegu.github.io/AnimeVRM.Motions/ に出しています。
-サイトを直したら、`docs/` を作り直してコミットします。
+本体は [http://megyo.jp/motions/](http://megyo.jp/motions/) に置きます。
+サイトを直したら、次のコマンドで `dist/` を作り直します。
 
 ```bash
-npm run build:pages
+npm run build
 ```
+
+`dist/` の中身をすべてサーバーの `/motions/` にアップロードします（`dist` フォルダ自体ではなく、その中の `index.html`・`assets/`・`models/`・`motions/`・`textures/`・`thumbs/`・`ogp.jpg`）。
+静的ファイルだけで動くので、サーバー側で Node.js や GitHub Actions を使う必要はありません。
+ビルド結果は `npm run preview` で起動し、表示されるローカルURLの `/motions/` で確認できます。
+
+GitHub Pages（main ブランチの `docs/`、[旧URL](https://uemegu.github.io/AnimeVRM.Motions/)）には、移転案内と新URLへのリンクだけを置いています。
+`docs/` のビルドは不要です。案内文を変える場合は `docs/index.html` を直接編集し、コミットします。
 
 共有したときの画像（OGP）は `public/ogp.jpg`（1200×630。上半身 P001 を選んだ画面）です。
 
