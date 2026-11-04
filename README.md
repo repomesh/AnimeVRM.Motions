@@ -3,7 +3,7 @@
 VRM 向けのポーズのモーション（Mixamo 形式の FBX）を配るサイトです。一覧から選ぶと、
 [AnimeVRM engine](https://github.com/uemegu/AnimeVRM.engine) で描いたアオイがそのポーズで動きます。
 
-公開先: [http://megyo.jp/motions/](http://megyo.jp/motions/)
+公開先: [https://game.megyo.jp/motions/](https://game.megyo.jp/motions/)
 
 プレビューの場所はアオイの部屋（順光の簡易3D）です。上半身のポーズは正面のバストアップ、全身のポーズは体が収まる距離から撮ります（座り・寝そべりは少し上から）。
 座り・横座り・寝そべりのポーズは、幅 1.6 m × 長さ 2.6 m のベッドの上で見せます。寝そべりは頭を枕側へ向け、マットレスの高さに合わせて置きます。
@@ -34,7 +34,7 @@ http://localhost:5194 を開きます。
 
 ## 公開
 
-本体は [http://megyo.jp/motions/](http://megyo.jp/motions/) に置きます。
+本体は [https://game.megyo.jp/motions/](https://game.megyo.jp/motions/) に置きます。
 サイトを直したら、次のコマンドで `dist/` を作り直します。
 
 ```bash
